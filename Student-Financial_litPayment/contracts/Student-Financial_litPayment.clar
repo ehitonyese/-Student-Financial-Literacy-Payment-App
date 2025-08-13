@@ -76,7 +76,6 @@
 (define-data-var next-request-id uint u1)
 
 ;; Public Functions
-
 ;; Register a new student
 (define-public (register-student (name (string-ascii 50)) (email (string-ascii 100)))
     (let
