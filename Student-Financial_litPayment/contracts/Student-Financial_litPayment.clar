@@ -206,7 +206,6 @@
         )
     )
 )
-
 ;; Set monthly budget
 (define-public (set-monthly-budget (budget-amount uint))
     (let
