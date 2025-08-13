@@ -247,7 +247,6 @@
         )
     )
 )
-
 ;; Set budget for specific category
 (define-public (set-category-budget (category (string-ascii 30)) (limit uint))
     (let
