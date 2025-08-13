@@ -113,7 +113,6 @@
         (ok student-id)
     )
 )
-
 ;; Deposit funds to student account
 (define-public (deposit-funds (amount uint))
     (let
