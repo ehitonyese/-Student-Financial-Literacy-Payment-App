@@ -154,7 +154,6 @@
         )
     )
 )
-
 ;; Make a payment
 (define-public (make-payment (amount uint) (category (string-ascii 30)) (description (string-ascii 200)))
     (let
