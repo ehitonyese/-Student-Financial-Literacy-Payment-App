@@ -274,7 +274,6 @@
         )
     )
 )
-
 ;; Complete a financial literacy module
 (define-public (complete-literacy-module (module-name (string-ascii 50)) (score uint))
     (let
