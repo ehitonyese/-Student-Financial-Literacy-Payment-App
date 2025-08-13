@@ -36,7 +36,6 @@
     { wallet-address: principal }
     { student-id: uint }
 )
-
 ;; Transaction history
 (define-map transactions
     { transaction-id: uint }
