@@ -60,7 +60,6 @@
     { student-id: uint, module-name: (string-ascii 50) }
     { completed: bool, completion-date: uint, score: uint }
 )
-
 ;; Payment requests (for institutional payments)
 (define-map payment-requests
     { request-id: uint }
