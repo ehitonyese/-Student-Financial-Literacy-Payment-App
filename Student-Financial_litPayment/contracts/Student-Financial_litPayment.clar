@@ -55,7 +55,6 @@
     { student-id: uint, category: (string-ascii 30) }
     { allocated: uint, spent: uint, limit: uint }
 )
-
 ;; Financial literacy modules completion
 (define-map literacy-modules
     { student-id: uint, module-name: (string-ascii 50) }
